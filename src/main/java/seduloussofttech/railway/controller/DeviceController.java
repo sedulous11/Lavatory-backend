@@ -32,6 +32,11 @@ public class DeviceController {
 
     private final CleaningEventRepository cleaningEventRepository;
 
+     @GetMapping("/check")
+    public String check(){
+        return "Working successfully...";
+    }
+
     @PostMapping("/{deviceId}/telemetry")
     public ResponseEntity<?> telemetry(
             @PathVariable String deviceId,
